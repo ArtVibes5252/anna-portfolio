@@ -229,11 +229,11 @@
   .presentation-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .presentation-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
   .portfolio-sections{display:flex;flex-direction:column}
-  .portfolio-sections #presentations{order:1}
-  .portfolio-sections #video{order:2}
-  .portfolio-sections #posters{order:3}
-  .portfolio-sections #course{order:4}
-  .portfolio-sections #marketplaces{order:5}
+  .portfolio-sections #posters{order:1}
+  .portfolio-sections #marketplaces{order:2}
+  .portfolio-sections #course{order:3}
+  .portfolio-sections #video{order:4}
+  .portfolio-sections #presentations{order:5}
   @media (max-width:900px){
     .projector-showcase{grid-template-columns:1fr}
     .projector-showcase>.case-image{width:min(100%,460px)}
@@ -381,11 +381,11 @@
 <nav class="top">
   <a href="#top" class="brand">Анна <em>Щербак</em></a>
   <ul>
-    <li><a href="#presentations">Презентации</a></li>
-    <li><a href="#video">Видео</a></li>
     <li><a href="#posters">Афиши</a></li>
-    <li><a href="#course">Работы с курса</a></li>
     <li><a href="#marketplaces">Маркетплейсы</a></li>
+    <li><a href="#course">Работы с курса</a></li>
+    <li><a href="#video">Видео</a></li>
+    <li><a href="#presentations">Презентации</a></li>
     <li><a href="#tools">Инструменты</a></li>
   </ul>
   <a href="#contact" class="cta">Написать</a>
@@ -427,11 +427,40 @@
 </header>
 
 <main class="portfolio-sections">
+<!-- ── АФИШИ И СОЦСЕТИ ── -->
+<section id="posters">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">— 01</span>
+      <h2 class="sec-title">Афиши <em>&</em> соцсети</h2>
+    </div>
+
+    <div class="poster-cases">
+      <article class="market-case reveal">
+        <div class="poster-mayak">
+          <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-match.jpg" alt="Афиша матча ФК Маяк"></div>
+          <div class="poster-stack">
+            <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-tournament.jpg" alt="Афиша турнира ФК Маяк"></div>
+            <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-lego-lineup.jpg" alt="Состав команды ФК Маяк в стиле Lego"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="market-case reveal">
+        <div class="poster-squid">
+          <div class="case-image" onclick="lb(this)"><img src="assets/posters/squid-game-announcement.jpg" alt="Афиша мероприятия Игра в кальмара"></div>
+          <div class="case-image" onclick="lb(this)"><img src="assets/posters/squid-game-lineup.jpg" alt="Афиша с составом участников мероприятия"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ── МАРКЕТПЛЕЙСЫ ── -->
 <section id="marketplaces">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">— 05</span>
+      <span class="sec-num">— 02</span>
       <h2 class="sec-title">Марк<em>ет</em>плейсы</h2>
       <div class="sec-note">Карточки товаров, инфографика, обложки для Wildberries, Ozon и Yandex Market.</div>
     </div>
@@ -463,11 +492,56 @@
   </div>
 </section>
 
+<!-- ── РАБОТЫ С КУРСА ── -->
+<section id="course">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">— 03</span>
+      <h2 class="sec-title">Работы <em>с курса</em></h2>
+    </div>
+    <div class="course-grid reveal">
+      <div class="case-image course-wide" onclick="lb(this)"><img src="assets/course/motor-oil-site.png" alt="Учебный дизайн сайта моторных масел"></div>
+      <div class="case-image" onclick="lb(this)"><img src="assets/course/motor-oil-social.png" alt="Учебный дизайн публикации о моторных маслах"></div>
+      <div class="case-image" onclick="lb(this)"><img src="assets/course/course-cover.png" alt="Обложка учебных работ курса"></div>
+      <div class="case-image course-wide" onclick="lb(this)"><img src="assets/course/nft-market-site.png" alt="Учебный дизайн сайта NFT-маркетплейса"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ВИДЕО ── -->
+<section id="video" class="video-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">— 04</span>
+      <h2 class="sec-title">Верти<em>кальное</em> видео</h2>
+      <div class="sec-note">Reels, Shorts, TikTok. Монтаж, ритм, субтитры и обложки.</div>
+    </div>
+
+    <div class="video-row">
+      <div class="vcard reveal" onclick="lbv(this)">
+        <span class="vlabel">Algebra Beauty</span>
+        <div class="media ar-v"><video preload="metadata" playsinline muted poster="assets/video/algebra-beauty-cover.png"><source src="assets/video/algebra-beauty.mp4" type="video/mp4"></video></div>
+        <div class="vplay">▶</div>
+      </div>
+      <div class="vcard reveal" onclick="lbv(this)">
+        <span class="vlabel">Ресторан «Дюшес»</span>
+        <div class="media ar-v"><video preload="metadata" playsinline muted><source src="assets/video/restaurant-duches.mp4" type="video/mp4"></video></div>
+        <div class="vplay">▶</div>
+      </div>
+      <div class="vcard reveal" onclick="lbv(this)">
+        <span class="vlabel">Меню</span>
+        <div class="media ar-v"><video preload="metadata" playsinline muted><source src="assets/video/menu.mp4" type="video/mp4"></video></div>
+        <div class="vplay">▶</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ── ПРЕЗЕНТАЦИИ ── -->
 <section id="presentations">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">— 01</span>
+      <span class="sec-num">— 05</span>
       <h2 class="sec-title">Презен<em>тации</em></h2>
     </div>
 
@@ -492,80 +566,6 @@
           <div class="case-image" onclick="lb(this)"><img src="assets/presentations/therapy-purpose.jpg" alt="Слайд о цели работы психолога"></div>
         </div>
       </article>
-    </div>
-  </div>
-</section>
-
-<!-- ── РАБОТЫ С КУРСА ── -->
-<section id="course">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">— 04</span>
-      <h2 class="sec-title">Работы <em>с курса</em></h2>
-    </div>
-    <div class="course-grid reveal">
-      <div class="case-image course-wide" onclick="lb(this)"><img src="assets/course/motor-oil-site.png" alt="Учебный дизайн сайта моторных масел"></div>
-      <div class="case-image" onclick="lb(this)"><img src="assets/course/motor-oil-social.png" alt="Учебный дизайн публикации о моторных маслах"></div>
-      <div class="case-image" onclick="lb(this)"><img src="assets/course/course-cover.png" alt="Обложка учебных работ курса"></div>
-      <div class="case-image course-wide" onclick="lb(this)"><img src="assets/course/nft-market-site.png" alt="Учебный дизайн сайта NFT-маркетплейса"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ── АФИШИ И СОЦСЕТИ ── -->
-<section id="posters">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">— 03</span>
-      <h2 class="sec-title">Афиши <em>&</em> соцсети</h2>
-    </div>
-
-    <div class="poster-cases">
-      <article class="market-case reveal">
-        <div class="poster-mayak">
-          <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-match.jpg" alt="Афиша матча ФК Маяк"></div>
-          <div class="poster-stack">
-            <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-tournament.jpg" alt="Афиша турнира ФК Маяк"></div>
-            <div class="case-image" onclick="lb(this)"><img src="assets/posters/mayak-lego-lineup.jpg" alt="Состав команды ФК Маяк в стиле Lego"></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="market-case reveal">
-        <div class="poster-squid">
-          <div class="case-image" onclick="lb(this)"><img src="assets/posters/squid-game-announcement.jpg" alt="Афиша мероприятия Игра в кальмара"></div>
-          <div class="case-image" onclick="lb(this)"><img src="assets/posters/squid-game-lineup.jpg" alt="Афиша с составом участников мероприятия"></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ── ВИДЕО ── -->
-<section id="video" class="video-sec">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-num">— 02</span>
-      <h2 class="sec-title">Верти<em>кальное</em> видео</h2>
-      <div class="sec-note">Reels, Shorts, TikTok. Монтаж, ритм, субтитры и обложки.</div>
-    </div>
-
-    <div class="video-row">
-      <div class="vcard reveal" onclick="lbv(this)">
-        <span class="vlabel">Algebra Beauty</span>
-        <div class="media ar-v"><video preload="metadata" playsinline muted poster="assets/video/algebra-beauty-cover.png"><source src="assets/video/algebra-beauty.mp4" type="video/mp4"></video></div>
-        <div class="vplay">▶</div>
-      </div>
-      <div class="vcard reveal" onclick="lbv(this)">
-        <span class="vlabel">Ресторан «Дюшес»</span>
-        <div class="media ar-v"><video preload="metadata" playsinline muted><source src="assets/video/restaurant-duches.mp4" type="video/mp4"></video></div>
-        <div class="vplay">▶</div>
-      </div>
-      <div class="vcard reveal" onclick="lbv(this)">
-        <span class="vlabel">Меню</span>
-        <div class="media ar-v"><video preload="metadata" playsinline muted><source src="assets/video/menu.mp4" type="video/mp4"></video></div>
-        <div class="vplay">▶</div>
-      </div>
     </div>
   </div>
 </section>
